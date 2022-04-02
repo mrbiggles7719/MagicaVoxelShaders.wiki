@@ -1,6 +1,6 @@
 Create models using custom totalistic rule.
 
-This shader is designed to run over many iterations.   You start with your initial conditions (ie some type of seed such as a small cube, etc.)  And tou apply the rules tou define to the volume.  Each time tou play, it applies your rules.   
+This shader is designed to run over many iterations.   You start with your initial conditions (ie some type of seed such as a small cube, etc.)  And you apply the rules you define to the volume.  Each time tou play, it applies your rules.   
 
 = Arguments
 
