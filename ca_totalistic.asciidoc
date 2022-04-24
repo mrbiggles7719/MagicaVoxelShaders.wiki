@@ -1,7 +1,6 @@
 Create models using custom totalistic rule.  
 
-image::https://user-images.githubusercontent.com/84603834/164985011-b38ed08f-4443-4e56-8993-059fa8c188c6.jpg [ca_totalistic output]
-
+image::https://user-images.githubusercontent.com/84603834/164985011-b38ed08f-4443-4e56-8993-059fa8c188c6.jpg[ca_totalistic sample]
 
 TLDR Summary:
 Takes a seed volume and applies an in-editor rule which transforms the volume in potentially thousands of ways.
