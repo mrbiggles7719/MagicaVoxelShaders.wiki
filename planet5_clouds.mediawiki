@@ -36,4 +36,6 @@ The noise offset on the x axis. Param limits prevent me from adding a y and z of
 
 === numCloudColors ===
 This dictates how many of the last selected colors are reserved for the cloud layers.   
+
+=== 
  
