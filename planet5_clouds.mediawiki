@@ -37,5 +37,20 @@ The noise offset on the x axis. Param limits prevent me from adding a y and z of
 === numCloudColors ===
 This dictates how many of the last selected colors are reserved for the cloud layers.   
 
-=== 
+=== cloudFreq ===
+Same as freq above, but only applies to the cloud layers.  
+
+=== cloudLacunarity ===
+See lacunarity above, applied to cloud layers.   
+ 
+
+=== cloudLayers ===
+Number of outer layers to use for clouds.  
+
+=== cut === 
+ 0 - do not cut.
+ 1 - vertical half spherr
+ 2 - horizontal half csphere
+3 - 3/4 vertical sphere
+
  
