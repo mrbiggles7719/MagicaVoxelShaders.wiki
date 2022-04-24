@@ -22,6 +22,15 @@ The seed used for the noise functions.
 === useAbs ===
 Influences how negative noise values are treated.   0 does means do not use.
  
+=== noiseType ===
+ # simplex
+ # perlin
+ # worley, max jitter. NonManhattan
+ # Worley, max jitter, Manhattan
+ # Worley, no jitter. NonManhattan
+ # Worley, no jitter, Manhattan
+
+
 === xOffset ===
 The noise offset on the x axis. Param limits prevent me from adding a y and z offset.
 
